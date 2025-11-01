@@ -1,0 +1,154 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    background: #020024;
+    background: linear-gradient(to right, rgba(2, 0, 36, 1) 0%, rgba(3, 3, 48, 1) 60%, rgba(13, 35, 74, 1) 100%);
+
+}
+
+/* Container main */
+.container {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5rem;
+    max-width: 70rem;
+    height: 100%;
+    border-radius: 5rem;
+    border: 0.1rem solid #778592;
+    margin-top: 5rem;
+    padding: 0 0 5rem 0;
+}
+
+/* Container from  */
+.container__form{
+    display: flex;
+    justify-content: center;
+    margin: 5rem 0 0 0;
+}
+
+/* input and btn */
+.container__input{
+    height: 7rem;
+    width: 45rem;
+    border-radius: 2rem;
+    padding-left: 2rem;
+    font-size: 2rem;
+    border: 0.1rem solid #778592;
+    margin: 0 1rem 0 0;
+    background-color: transparent;
+    color: white;
+}
+.container__input:focus{
+  outline: none;
+}
+
+/* Button */
+.btn{
+    height: 7rem;
+    width: 10rem;
+    border-radius: 2rem;
+    font-size: 2rem;
+    border: none ;
+    background-color: #192a49;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #0e4c86;
+    color: white;
+    cursor: pointer;
+}
+
+/* Bar */
+.container__bar{
+    background-color: #0e4c86;
+    height: 0.2rem;
+    width: 55rem;
+}
+
+/* Elements created in JS */
+.container-task{
+    height: 10rem;
+    width: 56rem;
+    border: 0.1rem solid #778592;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container-task:hover{
+    border: 0.0.9px solid white;
+}
+
+.name-task {
+    font-size: 2rem;
+    color: white;
+    margin: 0 0 0 2rem;
+}
+
+
+/* Disabled elements */
+
+.disable-name {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+/* Icon check */
+.icon-check{
+    width: 4rem;
+    height: 4rem;
+    font-size: 2.6rem;
+    color: rgb(177, 177, 177);
+}
+.atived-icon-check{
+    opacity: 0.5;
+    pointer-events: none;
+    color: green;
+}
+.desable-icon-check{
+    opacity: 0.5;
+    pointer-events: none;
+    color: rgba(255, 255, 255, 0.267);
+}
+.icon-check:hover {
+    cursor: pointer;
+    color: rgb(7, 197, 7);
+}
+
+/* Icon delet */
+.icon-delet{
+    width: 4rem;
+    height: 4rem;
+    font-size: 2.6rem;
+    color: rgb(177, 177, 177);
+    margin: 0 2rem 0 2rem;
+}
+.desable-icon-delet{
+    opacity: 0.5;
+    pointer-events: none;
+    color: rgba(255, 255, 255, 0.267);
+}
+.atived-icon-delet{
+    opacity: 0.5;
+    pointer-events: none;
+    color: rgb(255, 0, 0);
+}
+
+.icon-delet:hover{
+    color: red;
+    cursor: pointer;
+}
+
